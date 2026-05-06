@@ -1,0 +1,1 @@
+event_id,event_type,source,received_at_utc,received_at_local,device_id,esp_timestamp_ms,duration_ms,y_angle,triggered,webcam_fall_detected,webcam_confidence,snapshot_path,note
